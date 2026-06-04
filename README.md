@@ -111,7 +111,7 @@ B-pressure-project/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Blood-Pressure-Prediction-System.git
+git clone https://github.com/Monam1083/AI-Blood-Pressure-Prediction-System.git
 ```
 
 ### Move to Project Folder
